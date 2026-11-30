@@ -331,6 +331,21 @@ h1 {
 	line-height: var(--type-heading-large-line);
 }
 
+.panel-story {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+
+.panel-heading {
+	margin: 0;
+	font-family: var(--sans);
+	font-weight: 400;
+	font-size: var(--type-heading-small-size);
+	line-height: var(--type-heading-small-line);
+	color: var(--text);
+}
+
 .panel-copy {
 	color: var(--text);
 }
