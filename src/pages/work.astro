@@ -1,6 +1,5 @@
 ---
 import CaseStudy from "../components/CaseStudy.astro";
-import Highlight from "../components/Highlight.astro";
 import IconOpen from "../components/IconOpen.astro";
 import Logo from "../components/Logo.astro";
 import PageFooter from "../components/PageFooter.astro";
@@ -21,6 +20,12 @@ const studies = [
 		],
 	},
 	{
+		title: "Designing an AI first Design system and workflow",
+		meta: "ODAIA: Director, Product & Product Design",
+		summary:
+			"How we reframed prescribing behaviour insights around risk and opportunity, then redesigned their explanations to help pharmaceutical sales representatives understand why an insight mattered and what they could do next.",
+	},
+	{
 		title: "Turning prescribing insights into reasons to act",
 		meta: "ODAIA: Product Design Manager",
 		summary:
@@ -28,7 +33,7 @@ const studies = [
 	},
 	{
 		title: "The redesign professors had to trust",
-		meta: "Top Hat: Product Designer",
+		meta: "Top Hat : Product Designer",
 		summary:
 			"Separated reusable content from delivery to support Top Hat’s expansion into new teaching products. Classroom research revealed why professors struggled with the transition and guided a more predictable presentation experience.",
 		tags: ["Platform design", "Interaction design", "Research judgement", "Product judgement"],
@@ -178,73 +183,16 @@ const companies = [
 							</section>
 						))
 					}
-
-					<Highlight class="section-mark" />
-
-					<header class="work-header">
-						<h2>Case Studies</h2>
-						<p class="work-intro">Select work projects I made into case studies. Coming Soon.</p>
-					</header>
-
-					<div class="study-list">
-						{studies.map((study) => <CaseStudy {...study} heading="h3" />)}
-					</div>
 				</article>
 
 				<aside class="projects">
 					<header class="projects-intro">
-						<h2>Projects</h2>
-						<p>Various side projects of note.</p>
+						<h2>Case Studies</h2>
+						<p>Select work projects I made into case studies. Let’s chat.</p>
 					</header>
-					<section class="project">
-						<h3 class="project-title">
-							<a href="https://missive.to" target="_blank" rel="noreferrer">Missive</a>
-							<IconOpen />
-						</h3>
-						<p>
-							Designed and built Missive with <a href="https://mackeracher.com" target="_blank" rel="noreferrer">Anson</a>, an experiment in slower, more intentional
-							digital communication that borrows the rituals and anticipation of physical mail to
-							encourage thoughtful correspondence between friends.
-						</p>
-					</section>
-					<section class="project">
-						<h3 class="project-title">AI-readable design system for Missive</h3>
-						<p>
-							Built an AI-readable design system for Missive, combining Figma, design tokens, React
-							components, and Storybook with explicit implementation contracts so coding agents could
-							work independently while preserving design consistency.
-						</p>
-					</section>
-					<section class="project">
-						<h3 class="project-title">
-							<a href="https://metronome.ryanwsnow.com" target="_blank" rel="noreferrer">Metronome</a>
-							<IconOpen />
-						</h3>
-						<p>An experiment to see how faithfully Cursor could translate a fairly complex Figma design into code.</p>
-					</section>
-					<section class="project">
-						<h3 class="project-title">Archived (2016-2017)</h3>
-						<div class="archive-list">
-							<article class="archive-project">
-								<h4>Deeptree - Cadence</h4>
-								<p>
-									Cadence was conceived as a simpler, faster alternative to Jira. We built it and
-									used it to manage our own work, but struggled to define a value proposition
-									strong enough for such a competitive market. Realizing the scope was too
-									ambitious for our first product, we narrowed our focus and pivoted to CadenceBot.
-								</p>
-							</article>
-							<article class="archive-project">
-								<h4>Deeptree - Cadencebot</h4>
-								<p>
-									CadenceBot was a Slack app that notified developers when pull requests were ready
-									for review, keeping reviews moving without people having to chase one another. We
-									developed a small user base and successfully applied for funding, but ultimately
-									declined it when the team could not align on the product’s direction and strategy.
-								</p>
-							</article>
-						</div>
-					</section>
+					<div class="study-list">
+						{studies.map((study) => <CaseStudy {...study} heading="h3" />)}
+					</div>
 				</aside>
 			</div>
 		</main>
